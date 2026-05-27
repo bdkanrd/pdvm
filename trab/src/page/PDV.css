@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        90deg,
+        #5d5fef,
+        #7b61ff
+    );
+}
+
+.card{
+    width: 420px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+.card h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+    color: #1f1f1f;
+}
+
+.subtitulo{
+    color: rgb(107, 106, 106);
+    margin-bottom: 35px;
+}
+
+h2{
+    color: black;
+    padding: 9px 9px;
+}
+
+p{
+    color: rgb(109, 109, 109);
+}
+
+
+select, input{
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border: 2px solid #e5e5e5;
+    font-size: 18px;
+    background-color: rgb(223, 223, 223);
+    color: #1f1f1f;
+}
+
+button{
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 15px;
+    background-color: #6675f5;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #5867e8;
+}
+
+.resultado{
+    background-color: #f5f5f5;
+    border-left: 6px solid #6675f5;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.resultado h2{
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+.parcelas{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.parcela-card{
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+}
